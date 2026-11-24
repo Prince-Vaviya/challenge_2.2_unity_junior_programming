@@ -1,0 +1,4 @@
+repository "Essentials to 3D project/challenge_2.2_unity_junior_programming@13469691306864@cloud"
+  path "/"
+    br "/main"
+    co "/main"
